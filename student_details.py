@@ -1,10 +1,12 @@
-
 import sys
 
 def student_details(name, usn, college, city):
-    result = f"Name: {name}\nUSN: {usn}\nCollege: {college}\nCity: {city}"
-    print(result)
-    return result
+    print("Student Name:", name)
+    print("USN:", usn)
+    print("College:", college)
+    print("City:", city)
+
+    return name, usn, college, city
 
 
 if __name__ == "__main__":
