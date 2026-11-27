@@ -1,4 +1,6 @@
-from student_details import student_details
+from  student_details import inr_to_usd
 
-def test_student_details():
-    assert student_details("Rahul", "1AB23CS001", "ABC College", "Bangalore") == ("Rahul", "1AB23CS001", "ABC College", "Bangalore")
+def test_inr_to_usd():
+    assert inr_to_usd(9800) == 100
+    assert inr_to_usd(4900) == 50
+    assert inr_to_usd(980) == 10
